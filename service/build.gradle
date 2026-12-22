@@ -27,3 +27,7 @@ dependencies {
 
     testImplementation 'org.springframework.boot:spring-boot-starter-test:2.7.18'
 }
+
+tasks.named('test') {
+    useJUnitPlatform()
+}
