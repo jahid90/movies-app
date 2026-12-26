@@ -1,5 +1,5 @@
 plugins {
-    id 'org.springframework.boot' version '2.7.18'
+    id 'org.springframework.boot' version '4.2.1'
     id 'io.spring.dependency-management' version '1.1.7'
     id 'com.google.cloud.tools.jib' version '3.5.6'
     id 'java'
@@ -21,11 +21,11 @@ dependencies {
     annotationProcessor 'org.projectlombok:lombok:1.18.48'
 
     implementation 'org.projectlombok:lombok:1.18.48'
-    implementation 'org.springframework.boot:spring-boot-starter-data-mongodb:2.7.18'
-    implementation 'org.springframework.boot:spring-boot-starter-webflux:2.7.18'
+    implementation 'org.springframework.boot:spring-boot-starter-data-mongodb:4.2.1'
+    implementation 'org.springframework.boot:spring-boot-starter-webflux:4.2.1'
     implementation 'org.projectreactor:reactor-spring:1.0.1.RELEASE'
 
-    testImplementation 'org.springframework.boot:spring-boot-starter-test:2.7.18'
+    testImplementation 'org.springframework.boot:spring-boot-starter-test:4.2.1'
 }
 
 tasks.named('test') {
