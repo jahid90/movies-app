@@ -1,4 +1,4 @@
-FROM docker.io/library/eclipse-temurin:21-jdk AS builder
+FROM docker.io/library/eclipse-temurin:27-jdk AS builder
 
 WORKDIR /workspace
 
