@@ -5,6 +5,11 @@
       "matchUpdateTypes": ["minor", "patch"],
       "matchCurrentVersion": "!/^0/",
       "automerge": true
+    },
+    {
+      "description": "Pin Eclipse Temurin Docker image to 21 LTS matching service/Dockerfile",
+      "matchPackageNames": ["docker.io/library/eclipse-temurin", "eclipse-temurin"],
+      "allowedVersions": "<22"
     }
   ]
 }
