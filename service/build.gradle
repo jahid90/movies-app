@@ -1,6 +1,6 @@
 plugins {
-    id 'org.springframework.boot' version '2.7.18'
-    id 'io.spring.dependency-management' version '1.1.7'
+    // Gradle 9 requires Spring Boot Gradle plugin 3.5+ (2.7.x calls removed LenientConfiguration.getFiles())
+    id 'org.springframework.boot' version '3.5.16'
     id 'com.google.cloud.tools.jib' version '3.5.6'
     id 'java'
 }
@@ -20,6 +20,8 @@ repositories {
 dependencies {
     annotationProcessor 'org.projectlombok:lombok:1.18.48'
 
+    // Keep transitive Spring/Boot dependencies aligned to 2.7.18 without the dependency-management plugin importing Boot 3.5.16's BOM
+    implementation platform('org.springframework.boot:spring-boot-dependencies:2.7.18')
     implementation 'org.projectlombok:lombok:1.18.48'
     implementation 'org.springframework.boot:spring-boot-starter-data-mongodb:2.7.18'
     implementation 'org.springframework.boot:spring-boot-starter-webflux:2.7.18'
